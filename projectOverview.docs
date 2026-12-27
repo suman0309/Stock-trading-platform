@@ -34,3 +34,6 @@ robots.txt for serach enginee optimization then only crawling of website is done
 to create a new Branch--->>git checkout -b(branch) --branch name-->project-structure
 imr,fcc-->react start code
 in css each row gets divided in col and toltal remain const i.e 12 so col-6 col-6 total 12 i.e 50 50
+
+routing-->npm i react-browser-route
+then indexjs import browser rote routes and route
